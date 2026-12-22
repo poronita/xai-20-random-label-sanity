@@ -1,0 +1,14 @@
+[
+  {
+    "labels": "real labels",
+    "test_accuracy": 0.979,
+    "top5_share_builtin": 0.5751,
+    "largest_permutation_drop": 0.0252
+  },
+  {
+    "labels": "shuffled labels",
+    "test_accuracy": 0.5105,
+    "top5_share_builtin": 0.2078,
+    "largest_permutation_drop": 0.0084
+  }
+]
